@@ -46,7 +46,7 @@ int main()
 {
 
     Nodo *raiz = new Nodo(500);
-    
+
     raiz->izq = new Nodo(100);
     raiz->izq->izq = new Nodo(20);
     raiz->izq->izq->izq = new Nodo(5);
